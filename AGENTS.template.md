@@ -1,4 +1,4 @@
-# CLAUDE.md — <project_name>
+# AGENTS.md — <project_name>
 
 <project_name>: <short_description>
 
